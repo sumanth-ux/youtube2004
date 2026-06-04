@@ -1,0 +1,83 @@
+body{
+    scroll-behavior: smooth;
+}
+#lo{
+    color:blue
+}
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px;
+    color: red;
+    background-color:white;
+}
+.container{
+    display:flex;
+}
+aside{
+    color:chartreuse;
+    width:200px;
+}
+.videos{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content: space-between;
+    gap:20px;
+}
+.card{
+    width:300px;
+    border-radius:20px;
+    overflow:hidden;
+}
+.card:hover{
+    transform:scale(1.03);
+    transition:0.3s;
+    color: chartreuse;
+}
+.videos1{
+    display:flex;
+    flex-wrap: wrap;
+    gap:20px;
+}
+.card1{
+    border-radius:20px;
+    overflow:hidden;
+}
+.card1:hover{
+    transform:scale(1.03);
+    transition:0.3s;
+    color:yellow
+}
+.videos2{
+    display:flex;
+    flex-wrap: wrap;
+    gap:20px;
+}
+.card2{
+    border-radius:20px;
+    overflow:hidden;
+}
+.card2:hover{
+    transform:scale(1.03);
+    transition:0.3s;
+    color:blue;
+}
+.videos3{
+    display:flex;
+    flex-wrap: wrap;
+    gap:20px;
+}
+.card3{
+    border-radius:20px;
+    overflow:hidden;
+}
+.card3:hover{
+    transform:scale(1.03);
+    transition:0.3s;
+    color:chocolate;
+}
+#one{
+    display:flex;
+    background-color:white;
+}
